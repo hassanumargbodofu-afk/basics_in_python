@@ -1,64 +1,66 @@
-#  Exercises: Day 10
-for i in range(11) :
-    print(i)
+# for um in range(10) :
+#     print(um)
 
-count = 0
-while count <= 10 :
-    print(count)
-    count += 1
+# count = 0
+# while count < 11 :
+#     count += 1
+#     print(count)
 
-for i in range(10, -1, -1) :
-    print(i) 
+# for y in reversed(range(11)) :
+#     print(y)
 
-count = 10
-while count >= 0 :
-    print(count)
-    count -= 1
+# for y in range(11, -1, -1) :
+#     print(y)
 
-for i in range (1, 8):
-    print("#" * i)
+# count = 11
+# while count > 0 :
+#     count -= 1
+#     print(count)
 
-for i in range(9) :
-    for j in range (9) :
-        print("# " *  i, j)
+# fa = " "
+# for i in range(8) :
+#     fa = fa + ("#")
+#     print(fa)
 
+# for i in range(8) :
+#     jh = ""
+#     for j in range(8) :
+#         jh = jh + ("# ")
+#     print(jh)
 
-for i in range(11):
-    print(f"{i} x {i} = {i * i}")
-
-
-items = ['Python', 'Numpy', 'Pandas', 'Django', 'Flask']
-
-for item in items:
-    print(item)
-
-for i in range(0, 101, 2):
-    print(i)
+# for m in range(11):
+#     print(f"{m} * {m} = {m * m}")
 
 
-for i in range(1, 101, 2):
-    print(i)
+# lists = ['Python', 'Numpy','Pandas','Django', 'Flask']
 
+# for i in lists :
+#     print(i)
+
+# for i in range (100) :
+#     if i % 2 == 0 :
+#         print(i)
+
+
+# for i in range (100) :
+#     if i % 2 != 0 :
+#         print(i)
+
+
+# total = 0
+# for i in range(101) :
+#     total = total + i
+# print(total)
 
 total = 0
-
-for i in range(101):
-    total += i
-
-print("The sum of all numbers is", total)
-
-
-even_sum = 0
-odd_sum = 0
-
-for i in range(101):
+for i in range(101) :
     if i % 2 == 0:
-        even_sum += i
-    else:
-        odd_sum += i
+        total = total + i
+print(total)
 
-print("The sum of all evens is", even_sum)
-print("The sum of all odds is", odd_sum)
-
-
+total = 0
+for i in range(101) :
+    if i % 2 != 0:
+        total = total + i
+print(total)
 
